@@ -1,0 +1,856 @@
+{
+  "pessoas": [
+    {
+      "nome": "Ana Silva",
+      "CPF": "123.456.789-01",
+      "idade": 28,
+      "salario": 4500,
+      "cidade": "São Paulo",
+      "nacionalidade": "Brasileira",
+      "cargo": "Analista de Marketing",
+      "empresa": "Marketing Digital SA"
+    },
+    {
+      "nome": "Carlos Oliveira",
+      "CPF": "234.567.890-12",
+      "idade": 35,
+      "salario": 7800,
+      "cidade": "Rio de Janeiro",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Gerente de Projetos",
+      "empresa": "Tech Solutions Ltda"
+    },
+    {
+      "nome": "Maria Santos",
+      "CPF": "345.678.901-23",
+      "idade": 42,
+      "salario": 12000,
+      "cidade": "Belo Horizonte",
+      "nacionalidade": "Brasileira",
+      "cargo": "Diretora de RH",
+      "empresa": "Recursos Humanos Plus"
+    },
+    {
+      "nome": "João Pereira",
+      "CPF": "456.789.012-34",
+      "idade": 31,
+      "salario": 5500,
+      "cidade": "Curitiba",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Desenvolvedor Full Stack",
+      "empresa": "CodeWorks Brasil"
+    },
+    {
+      "nome": "Juliana Costa",
+      "CPF": "567.890.123-45",
+      "idade": 26,
+      "salario": 3800,
+      "cidade": "Porto Alegre",
+      "nacionalidade": "Brasileira",
+      "cargo": "Designer Gráfico",
+      "empresa": "Criativa Design Studio"
+    },
+    {
+      "nome": "Pedro Alves",
+      "CPF": "678.901.234-56",
+      "idade": 39,
+      "salario": 9200,
+      "cidade": "Salvador",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Contador Sênior",
+      "empresa": "Contabilidade & Cia"
+    },
+    {
+      "nome": "Fernanda Lima",
+      "CPF": "789.012.345-67",
+      "idade": 33,
+      "salario": 6700,
+      "cidade": "Fortaleza",
+      "nacionalidade": "Brasileira",
+      "cargo": "Engenheira Civil",
+      "empresa": "Construtora Horizonte"
+    },
+    {
+      "nome": "Rafael Souza",
+      "CPF": "890.123.456-78",
+      "idade": 29,
+      "salario": 5200,
+      "cidade": "Brasília",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Analista de Sistemas",
+      "empresa": "Tecnologia Avançada"
+    },
+    {
+      "nome": "Camila Rodrigues",
+      "CPF": "901.234.567-89",
+      "idade": 37,
+      "salario": 8500,
+      "cidade": "Manaus",
+      "nacionalidade": "Brasileira",
+      "cargo": "Gerente Comercial",
+      "empresa": "Vendas & Negócios"
+    },
+    {
+      "nome": "Lucas Ferreira",
+      "CPF": "012.345.678-90",
+      "idade": 24,
+      "salario": 3200,
+      "cidade": "Recife",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Assistente Administrativo",
+      "empresa": "Administração Eficiente"
+    },
+    {
+      "nome": "Beatriz Martins",
+      "CPF": "123.456.789-02",
+      "idade": 45,
+      "salario": 15000,
+      "cidade": "São Paulo",
+      "nacionalidade": "Brasileira",
+      "cargo": "Diretora Financeira",
+      "empresa": "Finanças Corporativas"
+    },
+    {
+      "nome": "Gabriel Araújo",
+      "CPF": "234.567.890-13",
+      "idade": 30,
+      "salario": 6200,
+      "cidade": "Goiânia",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Arquiteto",
+      "empresa": "Arquitetura Moderna"
+    },
+    {
+      "nome": "Larissa Nascimento",
+      "CPF": "345.678.901-24",
+      "idade": 27,
+      "salario": 4100,
+      "cidade": "Belém",
+      "nacionalidade": "Brasileira",
+      "cargo": "Jornalista",
+      "empresa": "Mídia & Comunicação"
+    },
+    {
+      "nome": "Thiago Carvalho",
+      "CPF": "456.789.012-35",
+      "idade": 41,
+      "salario": 10500,
+      "cidade": "Campinas",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Gerente de TI",
+      "empresa": "Soluções Tecnológicas"
+    },
+    {
+      "nome": "Patricia Gomes",
+      "CPF": "567.890.123-46",
+      "idade": 34,
+      "salario": 7200,
+      "cidade": "São Luís",
+      "nacionalidade": "Brasileira",
+      "cargo": "Advogada",
+      "empresa": "Escritório Jurídico Silva"
+    },
+    {
+      "nome": "Rodrigo Dias",
+      "CPF": "678.901.234-57",
+      "idade": 38,
+      "salario": 8900,
+      "cidade": "Vitória",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Médico Cardiologista",
+      "empresa": "Hospital São Lucas"
+    },
+    {
+      "nome": "Mariana Ribeiro",
+      "CPF": "789.012.345-68",
+      "idade": 25,
+      "salario": 3500,
+      "cidade": "Florianópolis",
+      "nacionalidade": "Brasileira",
+      "cargo": "Nutricionista",
+      "empresa": "Clínica Saúde & Vida"
+    },
+    {
+      "nome": "Felipe Barros",
+      "CPF": "890.123.456-79",
+      "idade": 32,
+      "salario": 6800,
+      "cidade": "Natal",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Professor Universitário",
+      "empresa": "Universidade Federal"
+    },
+    {
+      "nome": "Amanda Moreira",
+      "CPF": "901.234.567-80",
+      "idade": 29,
+      "salario": 5600,
+      "cidade": "João Pessoa",
+      "nacionalidade": "Brasileira",
+      "cargo": "Farmacêutica",
+      "empresa": "Farmácia Popular"
+    },
+    {
+      "nome": "Bruno Teixeira",
+      "CPF": "012.345.678-91",
+      "idade": 36,
+      "salario": 9500,
+      "cidade": "Cuiabá",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Engenheiro Mecânico",
+      "empresa": "Indústria Mecânica Brasil"
+    },
+    {
+      "nome": "Isabela Mendes",
+      "CPF": "123.456.789-03",
+      "idade": 40,
+      "salario": 11200,
+      "cidade": "Maceió",
+      "nacionalidade": "Brasileira",
+      "cargo": "Coordenadora Pedagógica",
+      "empresa": "Colégio Excelência"
+    },
+    {
+      "nome": "Diego Freitas",
+      "CPF": "234.567.890-14",
+      "idade": 28,
+      "salario": 4800,
+      "cidade": "Teresina",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Publicitário",
+      "empresa": "Agência Criativa"
+    },
+    {
+      "nome": "Vanessa Lopes",
+      "CPF": "345.678.901-25",
+      "idade": 43,
+      "salario": 13500,
+      "cidade": "Campo Grande",
+      "nacionalidade": "Brasileira",
+      "cargo": "Gerente de Operações",
+      "empresa": "Logística Express"
+    },
+    {
+      "nome": "Gustavo Castro",
+      "CPF": "456.789.012-36",
+      "idade": 31,
+      "salario": 7100,
+      "cidade": "Aracaju",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Analista Financeiro",
+      "empresa": "Banco Regional"
+    },
+    {
+      "nome": "Carolina Ramos",
+      "CPF": "567.890.123-47",
+      "idade": 26,
+      "salario": 3900,
+      "cidade": "Palmas",
+      "nacionalidade": "Brasileira",
+      "cargo": "Psicóloga",
+      "empresa": "Clínica Bem Estar"
+    },
+    {
+      "nome": "Henrique Pinto",
+      "CPF": "678.901.234-58",
+      "idade": 44,
+      "salario": 14800,
+      "cidade": "Ribeirão Preto",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Diretor Comercial",
+      "empresa": "Comércio Global Ltda"
+    },
+    {
+      "nome": "Letícia Campos",
+      "CPF": "789.012.345-69",
+      "idade": 33,
+      "salario": 6500,
+      "cidade": "Santos",
+      "nacionalidade": "Brasileira",
+      "cargo": "Veterinária",
+      "empresa": "Clínica Veterinária Pet Care"
+    },
+    {
+      "nome": "Marcelo Vieira",
+      "CPF": "890.123.456-70",
+      "idade": 37,
+      "salario": 8200,
+      "cidade": "Sorocaba",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Consultor Empresarial",
+      "empresa": "Consultoria Estratégica"
+    },
+    {
+      "nome": "Renata Cardoso",
+      "CPF": "901.234.567-81",
+      "idade": 30,
+      "salario": 5900,
+      "cidade": "Uberlândia",
+      "nacionalidade": "Brasileira",
+      "cargo": "Fisioterapeuta",
+      "empresa": "Centro de Reabilitação"
+    },
+    {
+      "nome": "Fábio Nogueira",
+      "CPF": "012.345.678-92",
+      "idade": 35,
+      "salario": 7600,
+      "cidade": "Joinville",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Engenheiro Elétrico",
+      "empresa": "Energia Sustentável SA"
+    },
+    {
+      "nome": "Aline Barbosa",
+      "CPF": "123.456.789-04",
+      "idade": 27,
+      "salario": 4300,
+      "cidade": "Londrina",
+      "nacionalidade": "Brasileira",
+      "cargo": "Assistente de Marketing",
+      "empresa": "Estratégia Digital"
+    },
+    {
+      "nome": "Vinícius Correia",
+      "CPF": "234.567.890-15",
+      "idade": 39,
+      "salario": 9800,
+      "cidade": "Niterói",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Gerente de Produto",
+      "empresa": "Inovação Tech"
+    },
+    {
+      "nome": "Tatiana Melo",
+      "CPF": "345.678.901-26",
+      "idade": 42,
+      "salario": 12500,
+      "cidade": "Caxias do Sul",
+      "nacionalidade": "Brasileira",
+      "cargo": "Gerente de Qualidade",
+      "empresa": "Indústria de Precisão"
+    },
+    {
+      "nome": "André Azevedo",
+      "CPF": "456.789.012-37",
+      "idade": 29,
+      "salario": 5300,
+      "cidade": "Pelotas",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Biólogo",
+      "empresa": "Instituto de Pesquisa Ambiental"
+    },
+    {
+      "nome": "Priscila Moura",
+      "CPF": "567.890.123-48",
+      "idade": 34,
+      "salario": 7400,
+      "cidade": "Maringá",
+      "nacionalidade": "Brasileira",
+      "cargo": "Dentista",
+      "empresa": "Clínica Odontológica Sorriso"
+    },
+    {
+      "nome": "Leonardo Monteiro",
+      "CPF": "678.901.234-59",
+      "idade": 46,
+      "salario": 16200,
+      "cidade": "São José dos Campos",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Diretor de Tecnologia",
+      "empresa": "Aerospace Tech"
+    },
+    {
+      "nome": "Bianca Duarte",
+      "CPF": "789.012.345-60",
+      "idade": 25,
+      "salario": 3600,
+      "cidade": "Piracicaba",
+      "nacionalidade": "Brasileira",
+      "cargo": "Estagiária de Engenharia",
+      "empresa": "Engenharia & Projetos"
+    },
+    {
+      "nome": "Roberto Fonseca",
+      "CPF": "890.123.456-71",
+      "idade": 41,
+      "salario": 10800,
+      "cidade": "Bauru",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Gerente Industrial",
+      "empresa": "Fábrica Nacional"
+    },
+    {
+      "nome": "Daniela Cunha",
+      "CPF": "901.234.567-82",
+      "idade": 32,
+      "salario": 6300,
+      "cidade": "Blumenau",
+      "nacionalidade": "Brasileira",
+      "cargo": "Relações Públicas",
+      "empresa": "Comunicação Corporativa"
+    },
+    {
+      "nome": "Matheus Santana",
+      "CPF": "012.345.678-93",
+      "idade": 28,
+      "salario": 4900,
+      "cidade": "Cascavel",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Agrônomo",
+      "empresa": "Agronegócio do Sul"
+    },
+    {
+      "nome": "Natália Tavares",
+      "CPF": "123.456.789-05",
+      "idade": 36,
+      "salario": 8600,
+      "cidade": "Franca",
+      "nacionalidade": "Brasileira",
+      "cargo": "Gerente de Vendas",
+      "empresa": "Calçados Premium"
+    },
+    {
+      "nome": "Caio Rezende",
+      "CPF": "234.567.890-16",
+      "idade": 30,
+      "salario": 5800,
+      "cidade": "Limeira",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Analista de Dados",
+      "empresa": "Data Analytics Brasil"
+    },
+    {
+      "nome": "Sabrina Borges",
+      "CPF": "345.678.901-27",
+      "idade": 38,
+      "salario": 9100,
+      "cidade": "Juiz de Fora",
+      "nacionalidade": "Brasileira",
+      "cargo": "Coordenadora de Projetos",
+      "empresa": "Projetos Integrados"
+    },
+    {
+      "nome": "Eduardo Pacheco",
+      "CPF": "456.789.012-38",
+      "idade": 45,
+      "salario": 14200,
+      "cidade": "Volta Redonda",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Gerente de Produção",
+      "empresa": "Siderúrgica Nacional"
+    },
+    {
+      "nome": "Mônica Xavier",
+      "CPF": "567.890.123-49",
+      "idade": 31,
+      "salario": 6100,
+      "cidade": "Guarulhos",
+      "nacionalidade": "Brasileira",
+      "cargo": "Engenheira Química",
+      "empresa": "Química Industrial"
+    },
+    {
+      "nome": "Ricardo Simões",
+      "CPF": "678.901.234-50",
+      "idade": 33,
+      "salario": 7000,
+      "cidade": "São Bernardo do Campo",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Designer de Produto",
+      "empresa": "Automóveis Brasileiros"
+    },
+    {
+      "nome": "Lívia Braga",
+      "CPF": "789.012.345-61",
+      "idade": 27,
+      "salario": 4600,
+      "cidade": "Osasco",
+      "nacionalidade": "Brasileira",
+      "cargo": "Tradutora",
+      "empresa": "Idiomas & Tradução"
+    },
+    {
+      "nome": "Paulo Miranda",
+      "CPF": "890.123.456-72",
+      "idade": 40,
+      "salario": 11700,
+      "cidade": "Santo André",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Gerente de Compras",
+      "empresa": "Varejo Nacional"
+    },
+    {
+      "nome": "Giovana Reis",
+      "CPF": "901.234.567-83",
+      "idade": 26,
+      "salario": 3700,
+      "cidade": "Mauá",
+      "nacionalidade": "Brasileira",
+      "cargo": "Social Media",
+      "empresa": "Agência de Publicidade"
+    },
+    {
+      "nome": "Cristiano Almeida",
+      "CPF": "012.345.678-94",
+      "idade": 37,
+      "salario": 8400,
+      "cidade": "Diadema",
+      "nacionalidade": "Brasileiro",
+      "cargo": "Coordenador de Logística",
+      "empresa": "Transporte & Distribuição"
+    }
+  ],
+  "equipamentos": [
+    {
+      "nome": "EST-IFA-01",
+      "tipo": "Interface de Áudio",
+      "marca": "Hammett",
+      "modelo": "HM-AUD-100",
+      "sn": "BF123ZSD357"
+    },
+    {
+      "nome": "EST-MIC-01",
+      "tipo": "Microfone Condensador",
+      "marca": "Vedder",
+      "modelo": "VD-SM7B",
+      "sn": "MC789KLM456"
+    },
+    {
+      "nome": "EST-MON-01",
+      "tipo": "Monitor de Estúdio",
+      "marca": "Hudson",
+      "modelo": "SL-HS8",
+      "sn": "YH234NOP789"
+    },
+    {
+      "nome": "EST-MES-01",
+      "tipo": "Mesa de Som",
+      "marca": "Ulrich",
+      "modelo": "UL-X32",
+      "sn": "BX567QRS012"
+    },
+    {
+      "nome": "EST-AMP-01",
+      "tipo": "Amplificador",
+      "marca": "Cornell",
+      "modelo": "CR-XTI4002",
+      "sn": "CW890TUV345"
+    },
+    {
+      "nome": "EST-MIC-02",
+      "tipo": "Microfone Dinâmico",
+      "marca": "Cobain",
+      "modelo": "CB-E835",
+      "sn": "SE123WXY678"
+    },
+    {
+      "nome": "EST-IFA-02",
+      "tipo": "Interface de Áudio",
+      "marca": "Hetfield",
+      "modelo": "HT-APOLLO8",
+      "sn": "UA456ZAB901"
+    },
+    {
+      "nome": "EST-FON-01",
+      "tipo": "Fone de Ouvido",
+      "marca": "Grohl",
+      "modelo": "GR-M50X",
+      "sn": "AT789CDE234"
+    },
+    {
+      "nome": "EST-PRE-01",
+      "tipo": "Pré-Amplificador",
+      "marca": "Newsted",
+      "modelo": "NW-1073",
+      "sn": "NV012FGH567"
+    },
+    {
+      "nome": "EST-COM-01",
+      "tipo": "Compressor",
+      "marca": "Abbott",
+      "modelo": "DB-166XS",
+      "sn": "DB345IJK890"
+    },
+    {
+      "nome": "EST-MON-02",
+      "tipo": "Monitor de Estúdio",
+      "marca": "Cantrell",
+      "modelo": "CT-ROKIT5",
+      "sn": "KR678LMN123"
+    },
+    {
+      "nome": "EST-MIC-03",
+      "tipo": "Microfone Condensador",
+      "marca": "Staley",
+      "modelo": "ST-U87",
+      "sn": "NE901OPQ456"
+    },
+    {
+      "nome": "EST-CAB-01",
+      "tipo": "Cabo XLR",
+      "marca": "Iommi",
+      "modelo": "IM-GOLD",
+      "sn": "MG234RST789"
+    },
+    {
+      "nome": "EST-DI-01",
+      "tipo": "Direct Box",
+      "marca": "Page",
+      "modelo": "PG-JDI",
+      "sn": "RD567UVW012"
+    },
+    {
+      "nome": "EST-POW-01",
+      "tipo": "Condicionador de Energia",
+      "marca": "Frusciante",
+      "modelo": "FR-P1800",
+      "sn": "FM890XYZ345"
+    },
+    {
+      "nome": "EST-MIC-04",
+      "tipo": "Microfone Shotgun",
+      "marca": "Morello",
+      "modelo": "MR-NTG3",
+      "sn": "RO123ABC678"
+    },
+    {
+      "nome": "EST-SUB-01",
+      "tipo": "Subwoofer",
+      "marca": "Osbourne",
+      "modelo": "OS-LSR310S",
+      "sn": "JB456DEF901"
+    },
+    {
+      "nome": "EST-EQU-01",
+      "tipo": "Equalizador",
+      "marca": "Plant",
+      "modelo": "PL-550A",
+      "sn": "AP789GHI234"
+    },
+    {
+      "nome": "EST-REV-01",
+      "tipo": "Reverb",
+      "marca": "Kiedis",
+      "modelo": "KD-PCM92",
+      "sn": "LX012JKL567"
+    },
+    {
+      "nome": "EST-MIC-05",
+      "tipo": "Microfone USB",
+      "marca": "Weiland",
+      "modelo": "WL-YETI",
+      "sn": "BL345MNO890"
+    },
+    {
+      "nome": "EST-MON-03",
+      "tipo": "Monitor de Estúdio",
+      "marca": "Gilmour",
+      "modelo": "GL-8030C",
+      "sn": "GE678PQR123"
+    },
+    {
+      "nome": "EST-IFA-03",
+      "tipo": "Interface de Áudio",
+      "marca": "Mustaine",
+      "modelo": "MS-STUDIO68C",
+      "sn": "PS901STU456"
+    },
+    {
+      "nome": "EST-MIC-06",
+      "tipo": "Microfone Lapela",
+      "marca": "Dio",
+      "modelo": "DI-4060",
+      "sn": "DP234VWX789"
+    },
+    {
+      "nome": "EST-AMP-02",
+      "tipo": "Amplificador de Fone",
+      "marca": "Tyler",
+      "modelo": "TY-HP60",
+      "sn": "PS567YZA012"
+    },
+    {
+      "nome": "EST-CAI-01",
+      "tipo": "Caixa Acústica",
+      "marca": "Blackmore",
+      "modelo": "BL-K12.2",
+      "sn": "QS890BCD345"
+    },
+    {
+      "nome": "EST-MIC-07",
+      "tipo": "Microfone Condensador",
+      "marca": "Vai",
+      "modelo": "VA-C414",
+      "sn": "AK123EFG678"
+    },
+    {
+      "nome": "EST-MON-04",
+      "tipo": "Monitor de Palco",
+      "marca": "Ament",
+      "modelo": "AM-EKX12P",
+      "sn": "EV456HIJ901"
+    },
+    {
+      "nome": "EST-MES-02",
+      "tipo": "Mesa de Som Digital",
+      "marca": "Satriani",
+      "modelo": "SA-SQ5",
+      "sn": "AH789KLM234"
+    },
+    {
+      "nome": "EST-PRE-02",
+      "tipo": "Pré-Amplificador",
+      "marca": "Butler",
+      "modelo": "BT-VHD",
+      "sn": "SS012NOP567"
+    },
+    {
+      "nome": "EST-COM-02",
+      "tipo": "Compressor/Limiter",
+      "marca": "Cameron",
+      "modelo": "CM-M350",
+      "sn": "TC345QRS890"
+    },
+    {
+      "nome": "EST-MIC-08",
+      "tipo": "Microfone Dinâmico",
+      "marca": "Rose",
+      "modelo": "RS-BETA58A",
+      "sn": "SH678TUV123"
+    },
+    {
+      "nome": "EST-IFA-04",
+      "tipo": "Interface de Áudio",
+      "marca": "Portnoy",
+      "modelo": "PT-BABYFACE",
+      "sn": "RM901WXY456"
+    },
+    {
+      "nome": "EST-FON-02",
+      "tipo": "Fone de Ouvido",
+      "marca": "Navarro",
+      "modelo": "NV-DT770",
+      "sn": "BY234ZAB789"
+    },
+    {
+      "nome": "EST-DI-02",
+      "tipo": "Direct Box Ativo",
+      "marca": "Lee",
+      "modelo": "LE-TYPE85",
+      "sn": "CO567CDE012"
+    },
+    {
+      "nome": "EST-CAB-02",
+      "tipo": "Cabo TRS",
+      "marca": "Rhoads",
+      "modelo": "RH-PROLINK",
+      "sn": "MO890FGH345"
+    },
+    {
+      "nome": "EST-MIC-09",
+      "tipo": "Microfone Ribbon",
+      "marca": "Inez",
+      "modelo": "IN-R121",
+      "sn": "RY123IJK678"
+    },
+    {
+      "nome": "EST-SUB-02",
+      "tipo": "Subwoofer Ativo",
+      "marca": "Kinney",
+      "modelo": "KN-THUMP18S",
+      "sn": "MK456LMN901"
+    },
+    {
+      "nome": "EST-EQU-02",
+      "tipo": "Equalizador Gráfico",
+      "marca": "Wylde",
+      "modelo": "WY-DN370",
+      "sn": "KT789OPQ234"
+    },
+    {
+      "nome": "EST-AMP-03",
+      "tipo": "Amplificador de Potência",
+      "marca": "Lombardo",
+      "modelo": "LM-IPD2400",
+      "sn": "LG012RST567"
+    },
+    {
+      "nome": "EST-MON-05",
+      "tipo": "Monitor de Estúdio",
+      "marca": "Bennington",
+      "modelo": "BN-A7X",
+      "sn": "AA345UVW890"
+    },
+    {
+      "nome": "EST-MIC-10",
+      "tipo": "Microfone Condensador",
+      "marca": "DeLonge",
+      "modelo": "DL-NT1A",
+      "sn": "RO678XYZ123"
+    },
+    {
+      "nome": "EST-IFA-05",
+      "tipo": "Interface de Áudio",
+      "marca": "Hoppus",
+      "modelo": "HP-ID14",
+      "sn": "AU901ABC456"
+    },
+    {
+      "nome": "EST-PRE-03",
+      "tipo": "Pré-Amplificador Valvulado",
+      "marca": "Trujillo",
+      "modelo": "TR-DUAL",
+      "sn": "MA234DEF789"
+    },
+    {
+      "nome": "EST-POW-02",
+      "tipo": "Filtro de Linha",
+      "marca": "Krieger",
+      "modelo": "KR-HTS800",
+      "sn": "MO567GHI012"
+    },
+    {
+      "nome": "EST-CAI-02",
+      "tipo": "Caixa Ativa",
+      "marca": "Gossard",
+      "modelo": "GS-TS315",
+      "sn": "AL890JKL345"
+    },
+    {
+      "nome": "EST-MIC-11",
+      "tipo": "Microfone Headset",
+      "marca": "McCready",
+      "modelo": "MC-E6",
+      "sn": "CO123MNO678"
+    },
+    {
+      "nome": "EST-FON-03",
+      "tipo": "Fone In-Ear",
+      "marca": "Starr",
+      "modelo": "SR-SE215",
+      "sn": "SH456PQR901"
+    },
+    {
+      "nome": "EST-COM-03",
+      "tipo": "Compressor Óptico",
+      "marca": "Halford",
+      "modelo": "HF-LA2A",
+      "sn": "UA789STU234"
+    },
+    {
+      "nome": "EST-MON-06",
+      "tipo": "Monitor de Referência",
+      "marca": "Bonham",
+      "modelo": "BH-SHAPE65",
+      "sn": "FC012VWX567"
+    },
+    {
+      "nome": "EST-MIC-12",
+      "tipo": "Microfone Omnidirecional",
+      "marca": "Adler",
+      "modelo": "AD-M30",
+      "sn": "EW345YZA890"
+    }
+  ]
+}
